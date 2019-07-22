@@ -8,7 +8,7 @@ In vagrant file I configured an IP adress for the VM:
 
 `config.vm.network :private_network, ip: "192.168.68.8"`
 
-and also forwarder port 5432:
+and also forwarded port 5432:
 
 `config.vm.network :forwarded_port, guest:5432, host:5432`
 
