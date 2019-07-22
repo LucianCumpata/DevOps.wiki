@@ -32,7 +32,7 @@ Don't forget to delete the '#' at the beginning if it exists!
 
 Also don't forget to set a password to the postgres user!
 
-After the file changes, you must restart `postgresql` by typing `$ sudo service postgresql restart`
+After the file changes, you must restart `postgresql` by typing `$ sudo service postgresql restart`, (Make sure to logout from postgres user by using _**Ctrl + d**_ before restarting).
 
 Now launch pgAdmin 4 from your host machine (eg. Windows 10). It will open in a browser. Click on _Add New Server_
 
