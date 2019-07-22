@@ -20,4 +20,4 @@
 
 * How to restart postgresql?
 
-`$ service postgresql restart`
+`# service postgresql restart`
