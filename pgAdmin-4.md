@@ -16,7 +16,7 @@ We'll reach the VM on 192.168.68.8
 
 Edit the `pg_hba.conf` file located in `/etc/postgresql/9.5/main` directory
 
-and add the following line under the " # Database administrative login by UNIX domain socket"
+and add the following line (number of spaces doesn't matter)
 
 `host    all    all    192.168.68.8/24    md5`
 
