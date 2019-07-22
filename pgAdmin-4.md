@@ -33,5 +33,6 @@ After the file changes, you must restart `postgresql` by typing `$ sudo service 
 Now launch pgAdmin 4 from your host machine (eg. Windows 10). It will open in a browser. Click on _Add New Server_
 
 Type the name, doesn't matter. Then in _Connection_ tab, enter the VM IP address defined earlier: 192.168.68.8
+
 Port: 5432 (it's the default one).
 Leave the username and password (if you didn't add a password) and click save. It should automatically connect to the database.
