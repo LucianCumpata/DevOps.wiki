@@ -14,7 +14,9 @@ and also forwarded port 5432:
 
 We'll reach the VM on 192.168.68.8
 
-Edit the `pg_hba.conf` file located in `/etc/postgresql/9.5/main` directory
+Edit the `pg_hba.conf` file located in `/etc/postgresql/<version_number>/main` directory
+
+(example:  /etc/postgresql/9.5/main/pg_hba.conf)
 
 and add the following line (number of spaces doesn't matter)
 
@@ -22,7 +24,7 @@ and add the following line (number of spaces doesn't matter)
 
 AND UNCOMMENT the last 3 lines beginning with _local replication postgres peer_
 
-Then we'll edit the `postgresql.conf` file located in  `/etc/postgresql/9.5/main` directory
+Then we'll edit the `postgresql.conf` file located in  `/etc/postgresql/<version_number>/main` directory
 
 and change the following line under the "# - Connection Settings -"
 to 
