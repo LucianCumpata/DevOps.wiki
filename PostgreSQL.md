@@ -17,3 +17,7 @@
 * How to find the postgresql.conf file?
 
 `$ psql -U postgres -c 'SHOW config_file'`
+
+* How to restart postgresql?
+
+`$ service postgresql restart`
