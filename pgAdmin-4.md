@@ -2,7 +2,7 @@
 
 We assume that pgAdmin is installed on a Windows 10 host and postgresql db on a linux/ubuntu VM.
 
-We also assume that the postgresql is installed with default settings.
+We also assume that the postgresql is installed with default settings from the Vagrant file with some of the settings defined below.
 
 In vagrant file I configured an IP adress for the VM:
 
