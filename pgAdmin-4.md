@@ -20,6 +20,8 @@ and add the following line under the " # Database administrative login by UNIX d
 
 `host    all    all    192.168.68.8/24    md5`
 
+AND UNCOMMENT the last 3 lines beginning with _local replication postgres peer_
+
 Then we'll edit the `postgresql.conf` file located in  `/etc/postgresql/9.5/main` directory
 
 and change the following line under the "# - Connection Settings -"
@@ -27,6 +29,8 @@ to
 `listen_adresses = '*'`
 
 Don't forget to delete the '#' at the beginning if it exists!
+
+Also don't forget to set a password to the postgres user!
 
 After the file changes, you must restart `postgresql` by typing `$ sudo service postgresql restart`
 
