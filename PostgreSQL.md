@@ -21,3 +21,16 @@
 * How to restart postgresql?
 
 `# service postgresql restart`
+
+* How to send psql commands through a bash script?
+
+`sudo -u postgres psql --command '<command>'`
+
+
+For example:
+`sudo -u postgres psql --command '\password postgres'`
+
+* How to change password in a script?
+
+`sudo -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'newpassword';"`
+
