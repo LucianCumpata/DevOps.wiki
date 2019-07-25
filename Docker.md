@@ -18,3 +18,7 @@ I will show how to run in detached mode with port forwarding:
 #`docker exec -it <container_id/container_name> <program_to_execute>`
 
 Ex: `sudo docker exec -it postgreSQL /bin/bash`
+
+* How to peak at a container output strea?
+
+#`docker attach --sig-proxy=false <container_name>`
