@@ -4,7 +4,7 @@ We assume that pgAdmin is installed on a Windows 10 host and postgresql db on a 
 
 We also assume that the postgresql is installed with default settings from the Vagrant file with some of the settings defined below.
 
-In vagrant file I configured an IP adress for the VM:
+In vagrant file I configured an IP address for the VM:
 
 `config.vm.network :private_network, ip: "192.168.68.8"`
 
@@ -28,7 +28,7 @@ Then we'll edit the `postgresql.conf` file located in  `/etc/postgresql/<version
 
 and change the following line under the "# - Connection Settings -"
 to 
-`listen_adresses = '*'`
+`listen_addresses = '*'`
 
 Don't forget to delete the '#' at the beginning if it exists!
 
