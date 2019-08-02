@@ -1,4 +1,5 @@
 * How to setup SonarQube on a Windows machine with SQL Server?
+
 Go [here](https://www.sonarqube.org/downloads/) and download SonarQube Community Edition.
 
 Extract the archive to C:\sonarqube
