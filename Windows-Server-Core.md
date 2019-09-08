@@ -20,7 +20,7 @@ Example:
 
 `Start-BitsTransfer -source https://download.microsoft.com/download/1/0/5/1059800B-F375-451C-B37E-758FFC7C8C8B/WindowsAdminCenter1904.1.msi -destination C:\Users\Administrator\Downloads`
 
-*Install Windows Admin Center from PowerShell
+* Install Windows Admin Center from PowerShell
 
 You must run the WAC installer silently using a local administrator account:
 
